@@ -20,7 +20,7 @@
 
 ## Profile
 
-I am a Medical Engineering researcher who has completed all coursework and thesis requirements for the Master of Engineering at the Asian Institute of Technology, Thailand. Formal degree conferral is expected in December 2026. My work combines engineering design with biology, focusing on microalgal cultivation, laboratory photobioreactors, optical characterisation, biomass handling, algal bioproducts and biomedical applications.
+I am a Medical Engineering researcher  at the Asian Institute of Technology, Thailand. My work combines engineering design with biology, focusing on microalgal cultivation, laboratory photobioreactors, optical characterisation, biomass handling, algal bioproducts and biomedical applications.
 
 My earlier Bachelor of Eastern Medicine and Surgery gave me a strong foundation in physiology, microbiology, biochemistry, pathology, pharmacology and clinical sciences. I am interested in interdisciplinary doctoral research connecting cultivation and bioprocess engineering with environmental biotechnology, omega 3 production, biomaterials and human health.
 
