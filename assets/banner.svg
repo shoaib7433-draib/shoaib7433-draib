@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Shoaib Akhtar — Medical Engineering Researcher</title>
+  <desc id="desc">A blue and teal research banner featuring stylised microalgae cells, light waves and engineering nodes.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07192d"/>
+      <stop offset="0.56" stop-color="#0b4561"/>
+      <stop offset="1" stop-color="#0b6b64"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55d8c1"/>
+      <stop offset="1" stop-color="#b8ef78"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
+  <path d="M0 238 C180 194 296 280 465 226 S773 177 1200 238 V300 H0Z" fill="#062033" opacity="0.6"/>
+  <path d="M0 260 C188 216 315 294 506 244 S827 207 1200 263" fill="none" stroke="#5ee1ca" stroke-opacity="0.28" stroke-width="3"/>
+
+  <g opacity="0.75" filter="url(#softGlow)">
+    <circle cx="1005" cy="82" r="48" fill="none" stroke="#6fe0c5" stroke-width="4"/>
+    <circle cx="1005" cy="82" r="28" fill="#56c9ad" fill-opacity="0.25"/>
+    <circle cx="1092" cy="168" r="31" fill="none" stroke="#b8ef78" stroke-width="3"/>
+    <circle cx="930" cy="196" r="22" fill="#b8ef78" fill-opacity="0.22" stroke="#b8ef78" stroke-width="2"/>
+    <circle cx="1138" cy="61" r="13" fill="#57d4bd"/>
+    <circle cx="887" cy="76" r="15" fill="#b8ef78" fill-opacity="0.8"/>
+  </g>
+
+  <g fill="none" stroke="#8de8d5" stroke-width="2" opacity="0.48">
+    <path d="M875 77 L957 82 L1070 151 L1128 69"/>
+    <path d="M940 186 L987 120 L1078 166"/>
+    <circle cx="875" cy="77" r="5" fill="#8de8d5"/>
+    <circle cx="957" cy="82" r="5" fill="#8de8d5"/>
+    <circle cx="1070" cy="151" r="5" fill="#8de8d5"/>
+    <circle cx="1128" cy="69" r="5" fill="#8de8d5"/>
+  </g>
+
+  <g opacity="0.33" stroke="url(#accent)" fill="none" stroke-width="4">
+    <path d="M770 36 C786 71 786 103 770 137"/>
+    <path d="M790 36 C806 71 806 103 790 137"/>
+    <path d="M810 36 C826 71 826 103 810 137"/>
+  </g>
+
+  <rect x="74" y="52" width="8" height="174" rx="4" fill="url(#accent)"/>
+  <text x="112" y="116" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">SHOAIB AKHTAR</text>
+  <text x="114" y="163" fill="#b8efdf" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500">MEDICAL ENGINEERING RESEARCHER</text>
+  <text x="114" y="205" fill="#e2f8f3" font-family="Arial, Helvetica, sans-serif" font-size="20">Microalgae • Photobioreactors • Bioprocessing • Biomaterials</text>
+</svg>
