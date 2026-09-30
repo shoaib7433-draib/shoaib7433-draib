@@ -30,8 +30,8 @@ My earlier Bachelor of Eastern Medicine and Surgery gave me a strong foundation 
 |---|---|
 | **Based in** | Bangkok / Pathum Thani, Thailand |
 | **Nationality** | Pakistani |
-| **Current status** | MEng requirements completed; formal conferral expected December 2026 |
-| **Primary research focus** | Microalgae, photobioreactors and high value bioproducts |
+| **Current status** | Master in Medical Engineering
+| **Primary research focus** | Microalgae cultivation,bioprocessing, photobioreactors and high value bioproducts |
 | **Interdisciplinary interests** | Environmental biotechnology, biomaterials, hydrogels and biomedical engineering |
 
 ## Research interests
