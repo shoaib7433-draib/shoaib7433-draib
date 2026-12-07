@@ -9,7 +9,7 @@
 <h1 align="center">Shoaib Akhtar</h1>
 
 <p align="center">
-  <strong>Medical Engineering Researcher | Microalgae & Photobioreactors | Bioprocessing, Biomaterials & Environmental Biotechnology</strong>
+  <strong>Medical Engineering & Biotechnology Researcher | Microalgae, Photobioreactors & Scientific Image Analysis</strong>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ## Profile
 
-I am a Medical Engineering researcher  at the Asian Institute of Technology, Thailand. My work combines engineering design with biology, focusing on microalgal cultivation, laboratory photobioreactors, optical characterisation, biomass handling, algal bioproducts and biomedical applications.
+I am a Medical Engineering researcher with a multidisciplinary background in biological sciences and engineering. My master's thesis at the Asian Institute of Technology (AIT), Thailand, focuses on laboratory-scale photobioreactor design, comparative microalgal cultivation, omega-3 fatty acid composition and reproducible computational image analysis. My broader interests include bioprocess engineering, environmental biotechnology and biomedical applications.
 
 My earlier Bachelor of Eastern Medicine and Surgery gave me a strong foundation in physiology, microbiology, biochemistry, pathology, pharmacology and clinical sciences. I am interested in interdisciplinary doctoral research connecting cultivation and bioprocess engineering with environmental biotechnology, omega 3 production, biomaterials and human health.
 
@@ -28,9 +28,9 @@ My earlier Bachelor of Eastern Medicine and Surgery gave me a strong foundation 
 
 | | |
 |---|---|
-| **Based in** | Bangkok / Pathum Thani, Thailand |
+| **Based in** | Thailand |
 | **Nationality** | Pakistani |
-| **Current status** | Master in Medical Engineering
+| **Current status** | MSc in Medical Engineering — final thesis completed; formal degree conferral expected December 2026 |
 | **Primary research focus** | Microalgae cultivation,bioprocessing, photobioreactors and high value bioproducts |
 | **Interdisciplinary interests** | Environmental biotechnology, biomaterials, hydrogels and biomedical engineering |
 
@@ -44,21 +44,23 @@ My earlier Bachelor of Eastern Medicine and Surgery gave me a strong foundation 
 
 ## Featured research
 
-### Scalable photobioreactor for microalgal omega 3 and protein production
+### Design and Evaluation of a Scalable Photobioreactor for Microalgal Omega-3 Production
 
-**Master's thesis, Asian Institute of Technology | August 2025 to August 2026**
+**Master's thesis, Asian Institute of Technology | December 2026**
 
-My thesis, **“Design and Evaluation of a Scalable Photobioreactor for Microalgal Omega 3 and Protein Production,”** compared *Chlorella vulgaris* TISTR 8580 and *Chlorella sorokiniana* TISTR 8260 under comparable laboratory cultivation conditions.
+My final thesis compared *Chlorella vulgaris* TISTR 8580 and *Chlorella sorokiniana* TISTR 8260 over a 14-day cultivation period in a laboratory-scale photobioreactor. Both strains were cultivated separately in BG-11 medium using 1 L Erlenmeyer flasks, continuous 4000 K LED illumination and aeration, with staged expansion from 100 to 200 to 400 mL per strain.
 
 Key contributions:
 
 - Designed and evaluated a laboratory photobioreactor using BG 11 medium, controlled white LED illumination and aeration
-- Expanded cultures in stages and monitored pH, temperature and visual growth
+- Expanded cultures in stages and monitored pH (approximately 7.0–7.7), temperature (25–28.7 °C) and visual growth
+- Evaluated image-derived greenness using normalized Excess Green (ExG), fixed elliptical regions of interest, per-pixel RGB calculations and median statistics
 - Examined both strains using bright field microscopy
 - Characterised the three 4000 K LED bars at the cultivation plane with an Ocean Optics USB4000 fibre optic spectrometer
 - Recovered and washed wet biomass by centrifugation
 - Prepared samples for external fatty acid testing and interpreted the resulting FAME GC FID report within the analytical limitations
-- Documented a reproducible workflow suitable for future optimisation and scale up studies
+- Documented a reproducible workflow including Python scripts, ROI definitions, sensitivity analyses, numerical verification and a replay notebook
+- Evaluated preliminary LED light interception, electricity use, study costs and requirements for future scale-up
 
 <p align="center">
   <img src="assets/photobioreactor-configuration.png" alt="Laboratory photobioreactor configuration used in the thesis" width="760">
@@ -84,6 +86,25 @@ Key contributions:
 
 <p align="center"><em>Recovered wet pellet mass from 400 mL cultures: 1.05 g for C. vulgaris and 0.60 g for C. sorokiniana. These values represent wet pellet mass, not dry biomass productivity.</em></p>
 
+### Selected experimental findings
+
+| Measurement | *C. vulgaris* TISTR 8580 | *C. sorokiniana* TISTR 8260 |
+|---|---:|---:|
+| Final culture volume | 400 mL | 400 mL |
+| Recovered wet pellet mass | 1.05 g | 0.60 g |
+| Alpha-linolenic acid (ALA; g/100 g sample) | 0.22 | 0.44 |
+| EPA and DHA | Not detected | Not detected |
+
+*C. vulgaris* had 75% greater recovered wet pellet mass, whereas *C. sorokiniana* showed twice the reported ALA concentration. EPA and DHA were not detected at the external laboratory's detection limit of 0.01 g/100 g. These are descriptive comparisons from one cultivation unit per strain; dry biomass productivity and industrial-scale performance were not established. Protein content could not be quantified because of insufficient biomass.
+
+### Computational image analysis and reproducibility
+
+The thesis's Appendix E documents a normalized ExG workflow based on 14 native RGB photographs, 28 manually defined elliptical ROIs and 107,190 retained pixel records. The workflow uses Python, NumPy, pandas, Pillow and Matplotlib, with a Jupyter replay notebook.
+
+`ExG = (2G - R - B) / (R + G + B)`
+
+The daily index is the median of retained per-pixel values within each ROI. The workflow excludes zero denominators, records pixel counts, preserves unrounded outputs and includes sensitivity checks. ExG is an image-derived colour indicator, not a calibrated measure of biomass concentration or chlorophyll. The full thesis analysis archive is separate from the public toolkit linked below.
+
 ### Research code
 
 - [Microalgae Research Toolkit](https://github.com/shoaib7433-draib/microalgae-research-toolkit): Python utilities for normalising LED spectra and summarising recovered wet biomass data
@@ -101,7 +122,7 @@ Key contributions:
 
 ## Education and training
 
-### Master of Engineering in Medical Engineering
+### Master of Science in Medical Engineering
 
 **Asian Institute of Technology, Thailand | August 2024 to December 2026**
 
@@ -120,11 +141,11 @@ Key contributions:
 
 ### Master's Thesis Researcher
 
-**Asian Institute of Technology | August 2025 to August 2026**
+**Asian Institute of Technology | Master's thesis dated December 2026**
 
 - Designed and evaluated a laboratory photobioreactor for two *Chlorella* strains
 - Prepared BG 11 culture medium and conducted staged culture expansion
-- Monitored environmental conditions and performed light microscopy
+- Monitored environmental conditions, performed light microscopy and evaluated image-derived greenness (ExG)
 - Acquired LED spectral data with an Ocean Optics USB4000 spectrometer
 - Harvested and washed wet biomass and prepared samples for external testing
 - Interpreted external fatty acid results without claiming direct operation of GC FID instrumentation
@@ -143,11 +164,14 @@ Key contributions:
 |---|---|
 | **Biological methods** | Culture medium preparation, microalgal cultivation, microscopy, centrifugation, biomass handling, sample labelling, specimen handling and laboratory safety |
 | **Measurement and instrumentation** | pH and temperature monitoring, LED spectral acquisition with Ocean Optics USB4000, electrode fabrication and calibration, interpretation of externally generated fatty acid reports and ECG fundamentals |
-| **Data and research communication** | Microsoft Excel, SPSS, MATLAB, basic Python, literature review, experimental documentation, scientific writing and academic presentations |
+| **Data and research communication** | Microsoft Excel, SPSS, MATLAB, Python-based scientific analysis (NumPy, pandas, Pillow, Matplotlib), Jupyter, RGB image analysis, ROI-based measurement, reproducibility documentation, scientific writing and academic presentations |
 | **Prototyping and productivity** | Arduino, Microsoft Word, PowerPoint and Canva |
 
 <p>
-  <img src="https://img.shields.io/badge/Python-Basic-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Python-Scientific%20Analysis-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/NumPy-Image%20Analysis-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Jupyter-Reproducibility-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/MATLAB-Data%20Analysis-EF6C00?style=flat-square" alt="MATLAB">
   <img src="https://img.shields.io/badge/Arduino-Prototyping-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
   <img src="https://img.shields.io/badge/SPSS-Statistics-052FAD?style=flat-square" alt="SPSS">
