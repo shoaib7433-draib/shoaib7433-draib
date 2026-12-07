@@ -126,7 +126,7 @@ The daily index is the median of retained per-pixel values within each ROI. The 
 
 **Asian Institute of Technology, Thailand | August 2024 to December 2026**
 
-- Completed all 48 credits, including 21 thesis credits
+- Total credits: 48 (including 22 thesis credits)
 - Relevant study: medical instrumentation, biological systems, characterisation methods, molecular nutrition, food toxicology and research methods
 
 ### Bachelor of Eastern Medicine and Surgery
