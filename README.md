@@ -252,7 +252,7 @@ The daily index is the median of retained per-pixel values within each ROI. The 
 ## Academic mentorship
 
 - **Dr. Branesh M. Pillai**, Master's thesis advisor, Asian Institute of Technology
-- **Professor Dieter W. Trau**, Master's thesis coadvisor, Asian Institute of Technology
+- **Professor Dieter W. Trau**, Master's thesis Co-Advisor, Asian Institute of Technology
 
 Professional contact details for academic referees are available on request.
 
