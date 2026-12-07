@@ -24,7 +24,7 @@ I am a Medical Engineering researcher with a multidisciplinary background in bio
 
 My earlier Bachelor of Eastern Medicine and Surgery gave me a strong foundation in physiology, microbiology, biochemistry, pathology, pharmacology and clinical sciences. I am interested in interdisciplinary doctoral research connecting cultivation and bioprocess engineering with environmental biotechnology, omega 3 production, biomaterials and human health.
 
-> **Current goal:** Funded PhD positions, exchange research placements, research assistantships and collaborations in China and internationally.
+> **Current goal:** Funded PhD positions, exchange research placements, research assistantships and collaborations worldwide.
 
 | | |
 |---|---|
