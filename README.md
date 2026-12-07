@@ -30,7 +30,7 @@ My earlier Bachelor of Eastern Medicine and Surgery gave me a strong foundation 
 |---|---|
 | **Based in** | Thailand |
 | **Nationality** | Pakistani |
-| **Current status** | MSc in Medical Engineering — final thesis completed; formal degree conferral expected December 2026 |
+| **Education** | Master in Medical Engineering (2026) |
 | **Primary research focus** | Microalgae cultivation,bioprocessing, photobioreactors and high value bioproducts |
 | **Interdisciplinary interests** | Environmental biotechnology, biomaterials, hydrogels and biomedical engineering |
 
@@ -122,12 +122,11 @@ The daily index is the median of retained per-pixel values within each ROI. The 
 
 ## Education and training
 
-### Master of Science in Medical Engineering
+### Master in Medical Engineering (2026)
 
 **Asian Institute of Technology, Thailand | August 2024 to December 2026**
 
 - Completed all 48 credits, including 21 thesis credits
-- Formal degree conferral expected in December 2026
 - Relevant study: medical instrumentation, biological systems, characterisation methods, molecular nutrition, food toxicology and research methods
 
 ### Bachelor of Eastern Medicine and Surgery
